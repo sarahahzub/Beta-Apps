@@ -34,18 +34,18 @@
       "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/assets/brave-beta.png",
       "manifest": {
         "id": "com.brave.browser",
-        "version": "1.99.5855",
+        "version": "1.99.5862",
         "type": "native",
         "title": "Brave Beta",
         "appDescription": "Unofficial test build of the Brave browser for webOS TVs, Shields ad blocking built in",
         "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/assets/brave-beta.png",
         "sourceUrl": "https://github.com/brave/brave-core/tree/v1.99.58",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/sarahahzub/Beta-Apps/releases/download/brave-beta-v1.99.5855/com.brave.browser_1.99.5855_arm.ipk",
+        "ipkUrl": "https://github.com/sarahahzub/Beta-Apps/releases/download/brave-beta-v1.99.5862/com.brave.browser_1.99.5862_arm.ipk",
         "ipkHash": {
-          "sha256": "44e99e9e2ea851c7e6f7764e731c96b9489488a828bd8107f2f6e4f69065bfb9"
+          "sha256": "477c259d61ccd6e51bd521812bea5c901a2e85a50c416e1fb7d8fbd2bf63ad86"
         },
-        "ipkSize": 125777934
+        "ipkSize": 126658942
       },
       "shortDescription": "Beta for testers: unofficial Brave browser with Shields ad blocking (webOS 4.4 and newer, tried on webOS 10)"
     },
