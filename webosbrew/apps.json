@@ -1,9 +1,9 @@
 {
   "paging": {
     "page": 1,
-    "count": 5,
+    "count": 4,
     "maxPage": 1,
-    "itemsTotal": 5
+    "itemsTotal": 4
   },
   "packages": [
     {
@@ -50,26 +50,25 @@
       "shortDescription": "Beta for testers: unofficial Brave browser with Shields ad blocking (webOS 4.4 and newer, tried on webOS 10)"
     },
     {
-      "id": "org.webosatl.manager",
-      "title": "webOS ATL 32-bit beta",
-      "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/assets/webosatl32-beta.png",
+      "id": "io.github.sarahahzub.webosatl",
+      "title": "ATL WebOS",
+      "iconUri": "https://raw.githubusercontent.com/sarahahzub/WebOS-ATL/main/manager/build/manager/art/icon.png",
       "manifest": {
-        "id": "org.webosatl.manager",
-        "version": "0.2.10",
-        "type": "web",
-        "title": "webOS ATL 32-bit beta",
-        "appDescription": "Beta of webOS ATL for testers: Android apps on the 32-bit runtime only (replaces webOS ATL)",
-        "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/assets/webosatl32-beta.png",
+        "id": "io.github.sarahahzub.webosatl",
+        "version": "0.2.197",
+        "type": "native",
+        "title": "ATL WebOS",
+        "appDescription": "Android apps on your TV, without root: each Android app becomes its own webOS app",
+        "iconUri": "https://raw.githubusercontent.com/sarahahzub/WebOS-ATL/main/manager/build/manager/art/icon.png",
         "sourceUrl": "https://github.com/sarahahzub/WebOS-ATL",
-        "rootRequired": true,
-        "ipkUrl": "https://github.com/sarahahzub/Beta-Apps/releases/download/webosatl32-beta-v0.2.10/org.webosatl.manager_0.2.10_all.ipk",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/sarahahzub/Beta-Apps/releases/download/webosatl-v0.2.197/io.github.sarahahzub.webosatl_0.2.197_arm.ipk",
         "ipkHash": {
-          "sha256": "928df8a9e6fc63649898d8eac8943e2dfa89bca7abd01b9f0f36e997a4f53d82"
+          "sha256": "7a49a596e23d77c8fd53df688e7f191a35d8e8048b215eed9e8809c91c432a1d"
         },
-        "ipkSize": 10340692
+        "ipkSize": 115369882
       },
-      "shortDescription": "Beta for testers: webOS ATL with only the 32-bit runtime (replaces webOS ATL, needs root)",
-      "fullDescriptionUrl": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/webosbrew/webosatl32-beta.html"
+      "shortDescription": "Beta for testers: Android apps on your TV without root, each Android app becomes its own webOS app"
     },
     {
       "id": "org.nativechromium.tvprobe",
@@ -92,27 +91,6 @@
       },
       "shortDescription": "Checks what your TV supports and writes a report for testers (any webOS version)",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/webosbrew/tvprobe.html"
-    },
-    {
-      "id": "io.github.sarahahzub.webosatl.nr",
-      "title": "webOS ATL",
-      "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/assets/webosatl32-beta.png",
-      "manifest": {
-        "id": "io.github.sarahahzub.webosatl.nr",
-        "version": "0.2.0",
-        "type": "native",
-        "title": "webOS ATL",
-        "appDescription": "webOS ATL for testers, non-rooted install: Android apps on the 32-bit runtime (slim build, no root needed)",
-        "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/assets/webosatl32-beta.png",
-        "sourceUrl": "https://github.com/sarahahzub/WebOS-ATL",
-        "rootRequired": false,
-        "ipkUrl": "https://github.com/sarahahzub/Beta-Apps/releases/download/webosatl32-beta-v0.2.6/io.github.sarahahzub.webosatl.nr_0.2.0_arm-slim.ipk",
-        "ipkHash": {
-          "sha256": "9a50b36b979a7fb89a0f2c75c49977233abf4d52c6fcd6d1e37b0bbd78b2dbe3"
-        },
-        "ipkSize": 168346392
-      },
-      "shortDescription": "Beta for testers: webOS ATL, non-rooted slim build (webOS 4.4 and newer)"
     }
   ]
 }
