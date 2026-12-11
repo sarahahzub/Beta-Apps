@@ -55,18 +55,18 @@
       "iconUri": "https://raw.githubusercontent.com/sarahahzub/WebOS-ATL/main/manager/build/manager/art/icon.png",
       "manifest": {
         "id": "io.github.sarahahzub.webosatl",
-        "version": "0.2.199",
+        "version": "0.2.200",
         "type": "native",
         "title": "ATL WebOS",
         "appDescription": "Android apps on your TV, without root: each Android app becomes its own webOS app",
         "iconUri": "https://raw.githubusercontent.com/sarahahzub/WebOS-ATL/main/manager/build/manager/art/icon.png",
         "sourceUrl": "https://github.com/sarahahzub/WebOS-ATL",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/sarahahzub/Beta-Apps/releases/download/webosatl-v0.2.199/io.github.sarahahzub.webosatl_0.2.199_arm.ipk",
+        "ipkUrl": "https://github.com/sarahahzub/Beta-Apps/releases/download/webosatl-v0.2.200/io.github.sarahahzub.webosatl_0.2.200_arm.ipk",
         "ipkHash": {
-          "sha256": "e45db439e50431448bbe21d9e5aa455d383760829cc22c0c032a0f8c3c0102dc"
+          "sha256": "67a6403d6cf2504894d8ac8930e790d1372422f7e19b65c143cc905d902e658b"
         },
-        "ipkSize": 115379210
+        "ipkSize": 115376242
       },
       "shortDescription": "Beta for testers: Android apps on your TV without root, each Android app becomes its own webOS app"
     },
