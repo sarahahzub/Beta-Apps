@@ -1,14 +1,14 @@
 {
   "id": "io.github.sarahahzub.atlstorage",
   "title": "ATL USB Storage",
-  "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/webosbrew/atlstorage.png",
-  "version": "0.3.0",
+  "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/atl-usbhelper/webosbrew/atlstorage.png",
+  "version": "0.3.4",
   "type": "web",
-  "appDescription": "Experimental helper for installed ATL. Requires rooted Homebrew Channel and system Python 3.8+. Formatting erases the selected partition. Back up first. Untested on TV.",
+  "appDescription": "Experimental USB storage helper for installed ATL. Requires rooted Homebrew Channel. Back up first. Formatting erases the selected partition. Restore apps and runtime before updating ATL.",
   "rootRequired": true,
-  "ipkUrl": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/webosbrew/io.github.sarahahzub.atlstorage_0.3.0_all.ipk",
+  "ipkUrl": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/atl-usbhelper/webosbrew/io.github.sarahahzub.atlstorage_0.3.4_all.ipk",
   "ipkHash": {
-    "sha256": "d4f5ed250268f3d3c2de7462ae34a939909d6986e3a9312948e48bac03fcfef0"
+    "sha256": "383ca03f3f51c0fd792f113903ddad9dc3abd9311215567eb07c6f0f664ec2d5"
   },
-  "ipkSize": 26428
+  "ipkSize": 32592
 }

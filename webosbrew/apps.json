@@ -1,116 +1,30 @@
 {
   "paging": {
     "page": 1,
-    "count": 5,
+    "count": 1,
     "maxPage": 1,
-    "itemsTotal": 5
+    "itemsTotal": 1
   },
   "packages": [
     {
-      "id": "org.nativechromium.browser.beta",
-      "title": "Chromium Beta",
-      "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/assets/chromium-beta.png",
-      "manifest": {
-        "id": "org.nativechromium.browser.beta",
-        "version": "0.0.66",
-        "type": "native",
-        "title": "Chromium Beta",
-        "appDescription": "Beta of WebOS Chromium for testers: one build for webOS 4.4 and newer",
-        "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/assets/chromium-beta.png",
-        "sourceUrl": "https://github.com/sarahahzub/WebOS-Chromium",
-        "rootRequired": false,
-        "ipkUrl": "https://github.com/sarahahzub/Beta-Apps/releases/download/chromium-beta-v0.0.66/org.nativechromium.browser.beta_0.0.66_arm.ipk",
-        "ipkHash": {
-          "sha256": "7f740764575e96c89a6718a901ab4b1cc9e42ff3fec1fa0a54bdda57db7c0952"
-        },
-        "ipkSize": 108493304
-      },
-      "shortDescription": "Beta for testers: Chromium for webOS 4.4 and newer",
-      "fullDescriptionUrl": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/webosbrew/chromium-beta.html"
-    },
-    {
-      "id": "com.brave.browser",
-      "title": "Brave Beta",
-      "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/assets/brave-beta.png",
-      "manifest": {
-        "id": "com.brave.browser",
-        "version": "1.99.5862",
-        "type": "native",
-        "title": "Brave Beta",
-        "appDescription": "Unofficial test build of the Brave browser for webOS TVs, Shields ad blocking built in",
-        "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/assets/brave-beta.png",
-        "sourceUrl": "https://github.com/brave/brave-core/tree/v1.99.58",
-        "rootRequired": false,
-        "ipkUrl": "https://github.com/sarahahzub/Beta-Apps/releases/download/brave-beta-v1.99.5862/com.brave.browser_1.99.5862_arm.ipk",
-        "ipkHash": {
-          "sha256": "477c259d61ccd6e51bd521812bea5c901a2e85a50c416e1fb7d8fbd2bf63ad86"
-        },
-        "ipkSize": 126658942
-      },
-      "shortDescription": "Beta for testers: unofficial Brave browser with Shields ad blocking (webOS 4.4 and newer, tried on webOS 10)"
-    },
-    {
-      "id": "io.github.sarahahzub.webosatl",
-      "title": "ATL WebOS",
-      "iconUri": "https://raw.githubusercontent.com/sarahahzub/WebOS-ATL/main/manager/build/manager/art/icon.png",
-      "manifest": {
-        "id": "io.github.sarahahzub.webosatl",
-        "version": "0.2.220",
-        "type": "native",
-        "title": "ATL WebOS",
-        "appDescription": "Android apps on your TV, without root: each Android app becomes its own webOS app",
-        "iconUri": "https://raw.githubusercontent.com/sarahahzub/WebOS-ATL/main/manager/build/manager/art/icon.png",
-        "sourceUrl": "https://github.com/sarahahzub/WebOS-ATL",
-        "rootRequired": false,
-        "ipkUrl": "https://github.com/sarahahzub/Beta-Apps/releases/download/webosatl-v0.2.220/io.github.sarahahzub.webosatl_0.2.220_arm.ipk",
-        "ipkHash": {
-          "sha256": "6d4d5d8c1b16055e06114ea834b5869151b977caaf3d2aca5f3a1ae1d677e639"
-        },
-        "ipkSize": 115407194
-      },
-      "shortDescription": "Beta for testers: Android apps on your TV without root, each Android app becomes its own webOS app"
-    },
-    {
-      "id": "org.nativechromium.tvprobe",
-      "title": "TV Probe",
-      "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/assets/tvprobe.png",
-      "manifest": {
-        "id": "org.nativechromium.tvprobe",
-        "version": "0.1.1",
-        "type": "native",
-        "title": "TV Probe",
-        "appDescription": "Reports what this TV supports (libraries, sandbox, Wayland, GPU, hardware video) for webOS support planning",
-        "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/assets/tvprobe.png",
-        "sourceUrl": "https://github.com/sarahahzub/WebOS-Chromium",
-        "rootRequired": false,
-        "ipkUrl": "https://github.com/sarahahzub/Beta-Apps/releases/download/tvprobe-v0.1.1/org.nativechromium.tvprobe_0.1.1_arm.ipk",
-        "ipkHash": {
-          "sha256": "1a82ea4cb8051f03b7f86d7d239795faa710e8bd2407be6de1f231036bc9f11e"
-        },
-        "ipkSize": 1317152
-      },
-      "shortDescription": "Checks what your TV supports and writes a report for testers (any webOS version)",
-      "fullDescriptionUrl": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/webosbrew/tvprobe.html"
-    },
-    {
       "id": "io.github.sarahahzub.atlstorage",
       "title": "ATL USB Storage",
-      "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/webosbrew/atlstorage.png",
+      "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/atl-usbhelper/webosbrew/atlstorage.png",
       "manifest": {
         "id": "io.github.sarahahzub.atlstorage",
         "title": "ATL USB Storage",
-        "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/webosbrew/atlstorage.png",
-        "version": "0.3.0",
+        "iconUri": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/atl-usbhelper/webosbrew/atlstorage.png",
+        "version": "0.3.4",
         "type": "web",
-        "appDescription": "Experimental helper for installed ATL. Requires rooted Homebrew Channel and system Python 3.8+. Formatting erases the selected partition. Back up first. Untested on TV.",
+        "appDescription": "Experimental USB storage helper for installed ATL. Requires rooted Homebrew Channel. Back up first. Formatting erases the selected partition. Restore apps and runtime before updating ATL.",
         "rootRequired": true,
-        "ipkUrl": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/main/webosbrew/io.github.sarahahzub.atlstorage_0.3.0_all.ipk",
+        "ipkUrl": "https://raw.githubusercontent.com/sarahahzub/Beta-Apps/atl-usbhelper/webosbrew/io.github.sarahahzub.atlstorage_0.3.4_all.ipk",
         "ipkHash": {
-          "sha256": "d4f5ed250268f3d3c2de7462ae34a939909d6986e3a9312948e48bac03fcfef0"
+          "sha256": "383ca03f3f51c0fd792f113903ddad9dc3abd9311215567eb07c6f0f664ec2d5"
         },
-        "ipkSize": 26428
+        "ipkSize": 32592
       },
-      "shortDescription": "Root required. Move ATL runtime and apps to USB. Experimental. Formatting erases data."
+      "shortDescription": "Move ATL apps and runtime to USB. Requires a rooted TV and Homebrew Channel."
     }
   ]
 }
